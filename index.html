@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kinga Wazi – Car and Health Insurance Support</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f2a2e;--teal:#0e4b53;--deep:#0a363c;--sun:#e8a33d;--soft:#eef4f2;--mut:#5b6d70;--card:#fbfcfb;--bg:#f6f9f8;--line:#dde7e4;
+--safe-t:env(safe-area-inset-top,0px);--safe-b:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e8f1ef;--bg:#0b1b1e;--card:#112a2e;--soft:#0f2427;--mut:#9db3b1;--line:#1f3d41}}
+:root[data-theme="dark"]{--ink:#e8f1ef;--bg:#0b1b1e;--card:#112a2e;--soft:#0f2427;--mut:#9db3b1;--line:#1f3d41}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + var(--safe-t))}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:var(--safe-b)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:var(--safe-t);background:var(--bg);z-index:30}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:var(--safe-t);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{font-weight:800;font-size:22px;letter-spacing:-.5px;display:flex;align-items:center;gap:8px}
+.logo i{width:26px;height:26px;border-radius:8px 8px 8px 2px;background:var(--sun);display:inline-block}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-weight:500;font-size:15px;color:var(--mut)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--teal);color:#fff;padding:12px 22px;border-radius:6px;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:#0b3d44}
+.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.6)}
+.tel{font-size:15px;font-weight:500;color:var(--mut)}
+.hero{position:relative;min-height:600px;color:#fff;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:linear-gradient(135deg,#1d5c64,#0a363c);background-image:url(images/hero.jpg),linear-gradient(135deg,#1d5c64,#0a363c);background-size:cover;background-position:center}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,40,45,.92) 0%,rgba(8,40,45,.65) 48%,rgba(8,40,45,.1) 100%)}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:60px}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--sun);margin:0 0 18px}
+h1,h2{letter-spacing:-.03em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,7vw,76px);font-weight:800;max-width:660px}
+h1 em,h2 em{font-style:normal;color:var(--sun)}
+.hero p.lead{font-size:18px;max-width:520px;margin:22px 0 32px;color:#dbe8e5}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+section{padding:84px 0}
+h2{font-size:clamp(30px,4.5vw,48px);font-weight:800}
+h2 em{color:#5f9a6e}
+.sub{color:var(--mut);max-width:520px;margin:14px 0 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);padding:26px;border-radius:6px}
+.card h3{margin:16px 0 8px;font-size:21px;letter-spacing:-.02em}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.ic{width:46px;height:46px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
+.ic svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+:root[data-theme="dark"] .ic svg{stroke:var(--sun)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.split .pic{min-height:460px;position:relative;overflow:hidden;border-radius:6px}
+.split .pic{background:linear-gradient(135deg,#3f8a8f,#0e4b53)}.split .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .txt{padding:20px 0 20px 56px;align-self:center}
+.pt{display:flex;gap:14px;margin-top:22px}
+.pt b{display:block}.pt span{color:var(--mut);font-size:15px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.person{border-radius:6px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.person .ph{height:260px;background:linear-gradient(135deg,#2a6b73,#0e3e45)}.person img{display:block;width:100%;height:260px;object-fit:cover;object-position:center 30%}
+.person div{padding:18px 20px 22px}
+.person h3{margin:0 0 2px;font-size:18px}
+.person small{color:var(--mut)}
+.person p{margin:10px 0 0;font-size:15px}
+.guide{background:var(--deep);color:#fff}
+.gbox{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.gbox h2{color:#fff}.gbox .sub{color:#b7cfcb}
+.panel{background:#fff;color:#0f2a2e;border-radius:6px;padding:30px}
+.panel label.q{display:block;font-weight:600;font-size:15px;margin:18px 0 8px}
+.panel h3{margin:0;font-size:26px;letter-spacing:-.02em}
+select{width:100%;padding:14px;border:1px solid #d5e0dd;border-radius:6px;font:inherit;background:#fff;color:#0f2a2e}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chk label{display:flex;gap:10px;align-items:center;border:1px solid #d5e0dd;padding:11px 12px;border-radius:6px;font-size:14px;cursor:pointer}
+.chk input{accent-color:#0e4b53;width:17px;height:17px}
+.res{margin-top:22px;padding-top:18px;border-top:1px solid #e3ebe8}
+.res b{font-size:22px;display:block;color:#0e4b53;line-height:1.3}
+.res small{color:#5b6d70}
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.story{padding:26px;border-left:4px solid var(--sun);background:var(--card);border-radius:0 6px 6px 0}
+.story p{margin:0 0 14px}
+.story span{color:var(--mut);font-size:14px}
+form.c{display:grid;gap:12px;max-width:520px}
+form.c input,form.c textarea{padding:14px;border:1px solid var(--line);border-radius:6px;font:inherit;background:var(--card);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px}
+.ok{display:none;color:#2f7d4f;font-weight:600}
+@media(max-width:860px){nav ul,.tel{display:none}.split,.gbox{grid-template-columns:1fr}.split .txt{padding:36px 0 0}.split .pic{min-height:320px}section{padding:60px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#juu"><i></i>Kinga Wazi</a>
+<nav><ul><li><a href="#huduma">Services</a></li><li><a href="#watu">People we help</a></li><li><a href="#mwongozo">Guide</a></li><li><a href="#wasiliana">Contact</a></li></ul></nav>
+<div class="row"><span class="tel">Call: 0700 000 000</span><a class="btn" href="#wasiliana">Get help</a></div>
+</div></header>
+
+<main id="juu">
+<div class="hero">
+<div class="bg"></div>
+<div class="shade"></div>
+<div class="wrap">
+<p class="kicker">Non-profit organisation – Dar es Salaam</p>
+<h1>Insurance is your right. <em>Let us make it clear.</em></h1>
+<p class="lead">We help drivers, boda boda riders and families choose the right car and health insurance, understand the terms, and claim what they are owed without being cheated.</p>
+<div class="row"><a class="btn" href="#mwongozo" style="background:var(--sun);color:#10282c">Try the insurance guide</a><a class="btn ghost" href="#watu">Read people’s stories</a></div>
+</div></div>
+
+<section id="huduma"><div class="wrap">
+<div class="head"><div><h2>All your insurance help, <em>in one place.</em></h2><p class="sub">From choosing a policy to following up your claim. Our services are free for those who qualify.</p></div></div>
+<div class="grid4">
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 16l1.5-5a2 2 0 012-1.4h7a2 2 0 012 1.4L19 16M4 16h16v3H4zM7 19v1.5M17 19v1.5"/></svg></div><h3>Car insurance</h3><p>Third party, comprehensive and boda boda cover. We explain what each one pays for.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"/></svg></div><h3>Health insurance</h3><p>NHIF and private family plans. We help you join and use your card.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6zM9 11h6M9 15h6"/></svg></div><h3>Claiming compensation</h3><p>We help you fill in forms, gather documents and follow your claim until it is paid.</p></div>
+<div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 5 2 5 5"/></svg></div><h3>Community education</h3><p>Free seminars for boda boda groups, food vendors and informal-sector workers.</p></div>
+</div></div></section>
+
+<section style="background:var(--soft)"><div class="wrap split">
+<div class="pic"><img src="images/mshauri.jpg" alt="A couple driving together, covered by car insurance" onerror="this.remove()"></div>
+<div class="txt"><p class="kicker" style="color:#5f9a6e">What makes us different</p>
+<h2>Good insurance is more than <em>paperwork.</em></h2>
+<p class="sub">It means knowing what is paid, what is rejected, and who to call the day an accident happens.</p>
+<div class="pt"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div><div><b>We don’t sell insurance</b><span>No commissions. Our advice favours no company.</span></div></div>
+<div class="pt"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div><div><b>We speak plainly</b><span>Complicated terms explained in everyday language.</span></div></div>
+<div class="pt"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg></div><div><b>We stay with you to the end</b><span>We follow your claim even if it takes months.</span></div></div>
+</div></div></section>
+
+<section id="watu"><div class="wrap">
+<div class="head"><div><h2>The people we help, <em>every day.</em></h2><p class="sub">Names and stories are examples.</p></div></div>
+<div class="people" id="people"></div>
+</div></section>
+
+<section class="guide" id="mwongozo"><div class="wrap gbox">
+<div><p class="kicker">Quick guide</p><h2>Not sure which insurance suits you?</h2>
+<p class="sub">Answer a few questions to get a starting point before you talk to our adviser. This is not final advice.</p></div>
+<div class="panel"><h3>Find your starting point</h3>
+<label class="q" for="kind">What do you need insurance for?</label>
+<select id="kind"><option value="gari">Private car</option><option value="boda">Motorcycle / boda boda</option><option value="biashara">Commercial vehicle / daladala</option><option value="afya">Family health</option></select>
+<span class="q" style="display:block;font-weight:600;font-size:15px;margin:18px 0 8px">What should it cover?</span>
+<div class="chk" id="opts"></div>
+<div class="res"><small>We suggest you start here</small><b id="out"></b><p id="note" style="margin:8px 0 14px;font-size:14px;color:#5b6d70"></p><a class="btn" href="#wasiliana">Talk to an adviser</a></div>
+</div></div></section>
+
+<section><div class="wrap">
+<div class="head"><div><h2>What our <em>clients say.</em></h2></div></div>
+<div class="stories">
+<div class="story"><p>My claim was rejected twice. They helped me understand why and resubmit it. It was paid within a month.</p><span>Juma, boda boda rider, Temeke (example)</span></div>
+<div class="story"><p>I was paying for health insurance without knowing what it covered. Now my whole family gets treated without worry.</p><span>Neema, food vendor, Ilala (example)</span></div>
+<div class="story"><p>They came to our stand and taught us things no insurance agent ever told us.</p><span>Hamisi, car owner (example)</span></div>
+</div></div></section>
+
+<section id="wasiliana" style="background:var(--soft)"><div class="wrap">
+<h2>Write to us, <em>we’ll call you.</em></h2><p class="sub" style="margin-bottom:28px">Tell us your problem briefly. We reply within two working days.</p>
+<form class="c" id="f"><input required placeholder="Your name" aria-label="Your name"><input required placeholder="Phone number" inputmode="tel" aria-label="Phone number"><textarea rows="4" placeholder="What insurance problem do you have?" aria-label="Problem"></textarea><button class="btn" type="submit">Send request</button><div class="ok" id="ok">Thank you! We have received your request.</div></form>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Kinga Wazi. All rights reserved. Non-profit organisation. Information on this site is guidance only, not legal advice.<br>Photos from Unsplash by Annie Spratt, Joshua Hanson, Karan Shiwalkar, Nana O and Random Institute.</div></footer>
+
+<script>
+var data=[
+['Juma Mwinyi','Boda boda rider','Received compensation after an accident at Mwenge.','juma.jpg'],
+['Neema Joseph','Food vendor','Now has health cover for her three children.','neema.jpg'],
+['Hamisi Salim','Car owner','Learned the difference between third party and comprehensive.','hamisi.jpg'],
+['Amina Said','Mother and farmer','Joined a community health plan for her whole family.','amina.jpg']];
+document.getElementById('people').innerHTML=data.map(function(d){return '<div class="person"><div class="ph"><img src="images/'+d[3]+'" alt="'+d[0]+'" onerror="this.remove()"></div><div><h3>'+d[0]+'</h3><small>'+d[1]+'</small><p>'+d[2]+'</p></div></div>'}).join('');
+var cfg={
+gari:[['Accident and damage to my car','Theft','Fire','Injuries / passengers'],['Third party + theft','Comprehensive','Comprehensive + passengers']],
+boda:[['My own accident','Motorcycle theft','Passengers','Third-party claims'],['Third party (minimum)','Third party + theft','Third party + passengers']],
+biashara:[['Passengers','Goods','Vehicle damage','Theft'],['Third party + passengers','Commercial comprehensive','Comprehensive + passengers']],
+afya:[['Parents','Children','Maternity','Chronic conditions'],['Basic NHIF','NHIF + extra private cover','Private family plan']]};
+var kind=document.getElementById('kind'),opts=document.getElementById('opts'),out=document.getElementById('out'),note=document.getElementById('note');
+function draw(){var c=cfg[kind.value];opts.innerHTML=c[0].map(function(o,i){return '<label><input type="checkbox" '+(i<1?'checked':'')+'>'+o+'</label>'}).join('');calc();}
+function calc(){var n=opts.querySelectorAll('input:checked').length,c=cfg[kind.value][1];var i=n<=1?0:n<=2?1:2;out.textContent=c[i];note.textContent='You selected '+n+' item'+(n==1?'':'s')+'. An adviser will review your situation before any final recommendation.';}
+kind.addEventListener('change',draw);opts.addEventListener('change',calc);draw();
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';e.target.reset();});
+</script>
+</body>
+</html>
